@@ -1,12 +1,12 @@
 {
-    "name": "",
+    "name": "rmmz-game",
     "main": "index.html",
-    "js-flags": "--expose-gc",
+    "chromium-args": "--force-color-profile=srgb",
     "window": {
-        "title": "",
-        "toolbar": false,
-        "width": 816,
-        "height": 624,
+        "title": "导盲犬的一生",
+        "width": 540,
+        "height": 960,
+        "position": "center",
         "icon": "icon/icon.png"
     }
 }
